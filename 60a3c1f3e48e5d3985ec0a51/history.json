@@ -1,8 +1,32 @@
 {
  "account": "@okugroup",
  "read_only": true,
- "exported_at": "Nov 28, 2026 8:53 PM ET",
+ "exported_at": "Nov 29, 2026 8:52 PM ET",
  "posts": [
+  {
+   "posted": "Sun Nov 29 \u00b7 6:11 PM ET",
+   "title": "This Week in AI & Robotics (Nov 22-28)",
+   "type": "Reel",
+   "mira": false,
+   "permalink": "https://www.instagram.com/reel/DgV-lXFxgEH/",
+   "views": 7,
+   "reach": 6,
+   "likes": 0,
+   "stats_as_of": "2026-11-29",
+   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17882142537633942.jpg"
+  },
+  {
+   "posted": "Sun Nov 29 \u00b7 9:03 AM ET",
+   "title": "Anthropic denies Claude sabotages users' work",
+   "type": "Reel",
+   "mira": true,
+   "permalink": "https://www.instagram.com/reel/DgU_7YDO9xS/",
+   "views": 5,
+   "reach": 4,
+   "likes": 1,
+   "stats_as_of": "2026-11-29",
+   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18020233916960385.jpg"
+  },
   {
    "posted": "Sat Nov 28 \u00b7 9:06 AM ET",
    "title": "Japan plans penalties in a tougher AI law",
@@ -12,7 +36,7 @@
    "views": 3,
    "reach": 3,
    "likes": 0,
-   "stats_as_of": "2026-11-28",
+   "stats_as_of": "2026-11-29",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18340826065272440.jpg"
   },
   {
@@ -21,10 +45,10 @@
    "type": "Reel",
    "mira": true,
    "permalink": "https://www.instagram.com/reel/DgP2eFdMzQC/",
-   "views": 4,
-   "reach": 3,
+   "views": 7,
+   "reach": 4,
    "likes": 1,
-   "stats_as_of": "2026-11-28",
+   "stats_as_of": "2026-11-29",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17919877431495553.jpg"
   },
   {
@@ -36,7 +60,7 @@
    "views": 3,
    "reach": 3,
    "likes": 1,
-   "stats_as_of": "2026-11-28",
+   "stats_as_of": "2026-11-29",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17872506822660469.jpg"
   },
   {
@@ -48,7 +72,7 @@
    "views": 3,
    "reach": 3,
    "likes": 1,
-   "stats_as_of": "2026-11-28",
+   "stats_as_of": "2026-11-29",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18153300358561259.jpg"
   },
   {
@@ -60,7 +84,7 @@
    "views": 7,
    "reach": 3,
    "likes": 0,
-   "stats_as_of": "2026-11-28",
+   "stats_as_of": "2026-11-29",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18128664880919933.jpg"
   },
   {
@@ -72,7 +96,7 @@
    "views": 5,
    "reach": 5,
    "likes": 1,
-   "stats_as_of": "2026-11-28",
+   "stats_as_of": "2026-11-29",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18141218176632421.jpg"
   },
   {
@@ -85,7 +109,7 @@
    "reach": 6,
    "likes": 0,
    "stats_as_of": "2026-11-28",
-   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18120606446034055.jpg"
+   "thumb": null
   },
   {
    "posted": "Sun Nov 22 \u00b7 9:10 AM ET",
