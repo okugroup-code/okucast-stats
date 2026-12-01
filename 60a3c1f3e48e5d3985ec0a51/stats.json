@@ -1,17 +1,17 @@
 {
  "account": "@okugroup",
  "read_only": true,
- "taken_at": "Nov 29, 2026 8:52 PM ET",
+ "taken_at": "Nov 30, 2026 8:53 PM ET",
  "followers": 20,
  "followers_change": 0,
- "prev_taken_at": "Nov 28",
+ "prev_taken_at": "Nov 29",
  "following": 112,
- "media_count": 48,
+ "media_count": 49,
  "last_24h": {
-  "views": 13,
-  "reach": 9,
+  "views": 4,
+  "reach": 3,
   "profile_views": 0,
-  "accounts_engaged": 1
+  "accounts_engaged": 0
  },
  "history": [
   {
@@ -133,33 +133,50 @@
   {
    "date": "2026-11-29",
    "followers": 20
+  },
+  {
+   "date": "2026-11-30",
+   "followers": 20
   }
  ],
  "posts": [
   {
-   "date": "Sun Nov 29",
-   "title": "This Week in AI & Robotics (Nov 22-28)",
+   "date": "Mon Nov 30",
+   "title": "Samsung to unveil its first humanoid robot at CES",
    "type": "Reel",
-   "views": 7,
-   "reach": 6,
+   "views": 4,
+   "reach": 3,
    "likes": 0,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avg_watch_s": 1,
+   "avg_watch_s": 5,
+   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18135440365881703.jpg"
+  },
+  {
+   "date": "Sun Nov 29",
+   "title": "This Week in AI & Robotics (Nov 22-28)",
+   "type": "Reel",
+   "views": 16,
+   "reach": 15,
+   "likes": 0,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "avg_watch_s": 2,
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17882142537633942.jpg"
   },
   {
    "date": "Sun Nov 29",
    "title": "Anthropic denies Claude sabotages users' work",
    "type": "Reel",
-   "views": 5,
-   "reach": 4,
+   "views": 6,
+   "reach": 5,
    "likes": 1,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avg_watch_s": 15,
+   "avg_watch_s": 14,
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18020233916960385.jpg"
   },
   {
@@ -226,19 +243,6 @@
    "shares": 0,
    "avg_watch_s": 10,
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18128664880919933.jpg"
-  },
-  {
-   "date": "Mon Nov 23",
-   "title": "India's Sarvam drops a cheaper open AI model",
-   "type": "Reel",
-   "views": 5,
-   "reach": 5,
-   "likes": 1,
-   "comments": 0,
-   "saves": 0,
-   "shares": 0,
-   "avg_watch_s": 6,
-   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18141218176632421.jpg"
   }
  ],
  "live": true
