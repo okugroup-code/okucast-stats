@@ -1,12 +1,12 @@
 {
  "account": "@okugroup",
  "read_only": true,
- "taken_at": "Nov 30, 2026 8:53 PM ET",
+ "taken_at": "Dec 1, 2026 8:49 PM ET",
  "followers": 20,
  "followers_change": 0,
- "prev_taken_at": "Nov 29",
+ "prev_taken_at": "Nov 30",
  "following": 112,
- "media_count": 49,
+ "media_count": 50,
  "last_24h": {
   "views": 4,
   "reach": 3,
@@ -137,9 +137,26 @@
   {
    "date": "2026-11-30",
    "followers": 20
+  },
+  {
+   "date": "2026-12-01",
+   "followers": 20
   }
  ],
  "posts": [
+  {
+   "date": "Tue Dec 1",
+   "title": "China adds export controls on advanced robots",
+   "type": "Reel",
+   "views": 4,
+   "reach": 3,
+   "likes": 0,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "avg_watch_s": 6,
+   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18121616317807200.jpg"
+  },
   {
    "date": "Mon Nov 30",
    "title": "Samsung to unveil its first humanoid robot at CES",
@@ -230,19 +247,6 @@
    "shares": 0,
    "avg_watch_s": 5,
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18153300358561259.jpg"
-  },
-  {
-   "date": "Tue Nov 24",
-   "title": "Ant Group bets big on a wheeled humanoid robot",
-   "type": "Reel",
-   "views": 7,
-   "reach": 3,
-   "likes": 0,
-   "comments": 0,
-   "saves": 0,
-   "shares": 0,
-   "avg_watch_s": 10,
-   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18128664880919933.jpg"
   }
  ],
  "live": true
