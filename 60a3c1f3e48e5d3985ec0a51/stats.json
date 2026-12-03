@@ -1,15 +1,15 @@
 {
  "account": "@okugroup",
  "read_only": true,
- "taken_at": "Dec 1, 2026 8:49 PM ET",
+ "taken_at": "Dec 2, 2026 8:48 PM ET",
  "followers": 20,
  "followers_change": 0,
- "prev_taken_at": "Nov 30",
+ "prev_taken_at": "Dec 1",
  "following": 112,
- "media_count": 50,
+ "media_count": 51,
  "last_24h": {
-  "views": 4,
-  "reach": 3,
+  "views": 2,
+  "reach": 2,
   "profile_views": 0,
   "accounts_engaged": 0
  },
@@ -141,9 +141,26 @@
   {
    "date": "2026-12-01",
    "followers": 20
+  },
+  {
+   "date": "2026-12-02",
+   "followers": 20
   }
  ],
  "posts": [
+  {
+   "date": "Wed Dec 2",
+   "title": "Amazon releases Ergo, its first open-weight AI model",
+   "type": "Reel",
+   "views": 2,
+   "reach": 2,
+   "likes": 0,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "avg_watch_s": 7,
+   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18086513132398366.jpg"
+  },
   {
    "date": "Tue Dec 1",
    "title": "China adds export controls on advanced robots",
@@ -188,7 +205,7 @@
    "title": "Anthropic denies Claude sabotages users' work",
    "type": "Reel",
    "views": 6,
-   "reach": 5,
+   "reach": 6,
    "likes": 1,
    "comments": 0,
    "saves": 0,
@@ -200,13 +217,13 @@
    "date": "Sat Nov 28",
    "title": "Japan plans penalties in a tougher AI law",
    "type": "Reel",
-   "views": 3,
-   "reach": 3,
+   "views": 4,
+   "reach": 4,
    "likes": 0,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avg_watch_s": 14,
+   "avg_watch_s": 12,
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18340826065272440.jpg"
   },
   {
@@ -214,7 +231,7 @@
    "title": "Volvo starts training humanoid robots in its car factory",
    "type": "Reel",
    "views": 7,
-   "reach": 4,
+   "reach": 5,
    "likes": 1,
    "comments": 0,
    "saves": 0,
@@ -234,19 +251,6 @@
    "shares": 0,
    "avg_watch_s": 22,
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17872506822660469.jpg"
-  },
-  {
-   "date": "Wed Nov 25",
-   "title": "One AI model for cars, drones and humanoid robots",
-   "type": "Reel",
-   "views": 3,
-   "reach": 3,
-   "likes": 1,
-   "comments": 0,
-   "saves": 0,
-   "shares": 0,
-   "avg_watch_s": 5,
-   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18153300358561259.jpg"
   }
  ],
  "live": true
