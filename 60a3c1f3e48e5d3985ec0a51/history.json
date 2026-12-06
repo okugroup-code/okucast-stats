@@ -1,18 +1,30 @@
 {
  "account": "@okugroup",
  "read_only": true,
- "exported_at": "Dec 4, 2026 8:46 PM ET",
+ "exported_at": "Dec 5, 2026 8:52 PM ET",
  "posts": [
+  {
+   "posted": "Sat Dec 5 \u00b7 9:01 AM ET",
+   "title": "Amazon's new AI brain already runs about five hundred robots",
+   "type": "Reel",
+   "mira": true,
+   "permalink": "https://www.instagram.com/reel/DgkcZ3kzFWi/",
+   "views": 5,
+   "reach": 3,
+   "likes": 1,
+   "stats_as_of": "2026-12-05",
+   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18027094025714781.jpg"
+  },
   {
    "posted": "Fri Dec 4 \u00b7 9:07 AM ET",
    "title": "China proposes rules to stop people falling for robots",
    "type": "Reel",
    "mira": true,
    "permalink": "https://www.instagram.com/reel/Dgh4XUUpm_m/",
-   "views": 2,
-   "reach": 2,
+   "views": 3,
+   "reach": 3,
    "likes": 1,
-   "stats_as_of": "2026-12-04",
+   "stats_as_of": "2026-12-05",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18141191932712240.jpg"
   },
   {
@@ -24,7 +36,7 @@
    "views": 5,
    "reach": 3,
    "likes": 1,
-   "stats_as_of": "2026-12-04",
+   "stats_as_of": "2026-12-05",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18116935847168457.jpg"
   },
   {
@@ -36,7 +48,7 @@
    "views": 3,
    "reach": 3,
    "likes": 0,
-   "stats_as_of": "2026-12-04",
+   "stats_as_of": "2026-12-05",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18086513132398366.jpg"
   },
   {
@@ -48,7 +60,7 @@
    "views": 4,
    "reach": 3,
    "likes": 0,
-   "stats_as_of": "2026-12-04",
+   "stats_as_of": "2026-12-05",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18121616317807200.jpg"
   },
   {
@@ -60,7 +72,7 @@
    "views": 4,
    "reach": 3,
    "likes": 0,
-   "stats_as_of": "2026-12-04",
+   "stats_as_of": "2026-12-05",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18135440365881703.jpg"
   },
   {
@@ -72,7 +84,7 @@
    "views": 16,
    "reach": 15,
    "likes": 0,
-   "stats_as_of": "2026-12-04",
+   "stats_as_of": "2026-12-05",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17882142537633942.jpg"
   },
   {
@@ -84,7 +96,7 @@
    "views": 6,
    "reach": 6,
    "likes": 1,
-   "stats_as_of": "2026-12-04",
+   "stats_as_of": "2026-12-05",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18020233916960385.jpg"
   },
   {
@@ -97,7 +109,7 @@
    "reach": 4,
    "likes": 0,
    "stats_as_of": "2026-12-04",
-   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18340826065272440.jpg"
+   "thumb": null
   },
   {
    "posted": "Fri Nov 27 \u00b7 9:04 AM ET",
