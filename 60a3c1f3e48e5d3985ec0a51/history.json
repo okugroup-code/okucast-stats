@@ -1,8 +1,20 @@
 {
  "account": "@okugroup",
  "read_only": true,
- "exported_at": "Dec 7, 2026 8:48 PM ET",
+ "exported_at": "Dec 8, 2026 8:48 PM ET",
  "posts": [
+  {
+   "posted": "Tue Dec 8 \u00b7 9:08 AM ET",
+   "title": "California lawmakers want to pause self-improving AI",
+   "type": "Reel",
+   "mira": true,
+   "permalink": "https://www.instagram.com/reel/DgsLpyuhcc4/",
+   "views": 2,
+   "reach": 2,
+   "likes": 1,
+   "stats_as_of": "2026-12-08",
+   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18133901332843328.jpg"
+  },
   {
    "posted": "Mon Dec 7 \u00b7 9:13 AM ET",
    "title": "A self-driving snow tank makes deliveries in Sweden",
@@ -12,7 +24,7 @@
    "views": 4,
    "reach": 3,
    "likes": 1,
-   "stats_as_of": "2026-12-07",
+   "stats_as_of": "2026-12-08",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18030750983874616.jpg"
   },
   {
@@ -24,7 +36,7 @@
    "views": 3,
    "reach": 3,
    "likes": 0,
-   "stats_as_of": "2026-12-07",
+   "stats_as_of": "2026-12-08",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18103178486662513.jpg"
   },
   {
@@ -36,7 +48,7 @@
    "views": 6,
    "reach": 4,
    "likes": 1,
-   "stats_as_of": "2026-12-07",
+   "stats_as_of": "2026-12-08",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17901104997412349.jpg"
   },
   {
@@ -48,7 +60,7 @@
    "views": 7,
    "reach": 4,
    "likes": 1,
-   "stats_as_of": "2026-12-07",
+   "stats_as_of": "2026-12-08",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18027094025714781.jpg"
   },
   {
@@ -60,7 +72,7 @@
    "views": 3,
    "reach": 3,
    "likes": 1,
-   "stats_as_of": "2026-12-07",
+   "stats_as_of": "2026-12-08",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18141191932712240.jpg"
   },
   {
@@ -72,7 +84,7 @@
    "views": 5,
    "reach": 3,
    "likes": 1,
-   "stats_as_of": "2026-12-07",
+   "stats_as_of": "2026-12-08",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18116935847168457.jpg"
   },
   {
@@ -84,7 +96,7 @@
    "views": 3,
    "reach": 3,
    "likes": 0,
-   "stats_as_of": "2026-12-07",
+   "stats_as_of": "2026-12-08",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18086513132398366.jpg"
   },
   {
@@ -97,7 +109,7 @@
    "reach": 3,
    "likes": 0,
    "stats_as_of": "2026-12-07",
-   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18121616317807200.jpg"
+   "thumb": null
   },
   {
    "posted": "Mon Nov 30 \u00b7 9:02 AM ET",
