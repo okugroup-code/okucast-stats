@@ -1,18 +1,30 @@
 {
  "account": "@okugroup",
  "read_only": true,
- "exported_at": "Dec 9, 2026 8:46 PM ET",
+ "exported_at": "Dec 10, 2026 8:50 PM ET",
  "posts": [
+  {
+   "posted": "Thu Dec 10 \u00b7 9:05 AM ET",
+   "title": "OpenAI's AI agents redesign a Mazda crash part",
+   "type": "Reel",
+   "mira": true,
+   "permalink": "https://www.instagram.com/reel/DgxU1ZqhStA/",
+   "views": 3,
+   "reach": 2,
+   "likes": 1,
+   "stats_as_of": "2026-12-10",
+   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18170501950493712.jpg"
+  },
   {
    "posted": "Wed Dec 9 \u00b7 9:09 AM ET",
    "title": "Nano Banana 3 adds transparent backgrounds and layers",
    "type": "Reel",
    "mira": true,
    "permalink": "https://www.instagram.com/reel/DguwlfTpxTF/",
-   "views": 3,
-   "reach": 3,
+   "views": 6,
+   "reach": 5,
    "likes": 1,
-   "stats_as_of": "2026-12-09",
+   "stats_as_of": "2026-12-10",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18252353260312828.jpg"
   },
   {
@@ -24,7 +36,7 @@
    "views": 2,
    "reach": 2,
    "likes": 1,
-   "stats_as_of": "2026-12-09",
+   "stats_as_of": "2026-12-10",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18133901332843328.jpg"
   },
   {
@@ -36,7 +48,7 @@
    "views": 4,
    "reach": 3,
    "likes": 1,
-   "stats_as_of": "2026-12-09",
+   "stats_as_of": "2026-12-10",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18030750983874616.jpg"
   },
   {
@@ -48,7 +60,7 @@
    "views": 3,
    "reach": 3,
    "likes": 0,
-   "stats_as_of": "2026-12-09",
+   "stats_as_of": "2026-12-10",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18103178486662513.jpg"
   },
   {
@@ -60,7 +72,7 @@
    "views": 6,
    "reach": 4,
    "likes": 1,
-   "stats_as_of": "2026-12-09",
+   "stats_as_of": "2026-12-10",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17901104997412349.jpg"
   },
   {
@@ -72,7 +84,7 @@
    "views": 7,
    "reach": 4,
    "likes": 1,
-   "stats_as_of": "2026-12-09",
+   "stats_as_of": "2026-12-10",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18027094025714781.jpg"
   },
   {
@@ -84,7 +96,7 @@
    "views": 3,
    "reach": 3,
    "likes": 1,
-   "stats_as_of": "2026-12-09",
+   "stats_as_of": "2026-12-10",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18141191932712240.jpg"
   },
   {
@@ -97,7 +109,7 @@
    "reach": 3,
    "likes": 1,
    "stats_as_of": "2026-12-09",
-   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18116935847168457.jpg"
+   "thumb": null
   },
   {
    "posted": "Wed Dec 2 \u00b7 9:05 AM ET",
