@@ -1,16 +1,16 @@
 {
  "account": "@okugroup",
  "read_only": true,
- "taken_at": "Dec 10, 2026 8:50 PM ET",
+ "taken_at": "Dec 11, 2026 8:51 PM ET",
  "followers": 20,
  "followers_change": 0,
- "prev_taken_at": "Dec 9",
+ "prev_taken_at": "Dec 10",
  "following": 113,
- "media_count": 60,
+ "media_count": 61,
  "last_24h": {
-  "views": 3,
-  "reach": 2,
-  "profile_views": 1,
+  "views": 4,
+  "reach": 3,
+  "profile_views": 0,
   "accounts_engaged": 1
  },
  "history": [
@@ -177,20 +177,37 @@
   {
    "date": "2026-12-10",
    "followers": 20
+  },
+  {
+   "date": "2026-12-11",
+   "followers": 20
   }
  ],
  "posts": [
   {
-   "date": "Thu Dec 10",
-   "title": "OpenAI's AI agents redesign a Mazda crash part",
+   "date": "Fri Dec 11",
+   "title": "Meta's AI rebuilds movie scenes from brain scans",
    "type": "Reel",
    "views": 3,
-   "reach": 2,
+   "reach": 3,
    "likes": 1,
    "comments": 0,
    "saves": 0,
    "shares": 0,
    "avg_watch_s": 11,
+   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18123264730771315.jpg"
+  },
+  {
+   "date": "Thu Dec 10",
+   "title": "OpenAI's AI agents redesign a Mazda crash part",
+   "type": "Reel",
+   "views": 4,
+   "reach": 3,
+   "likes": 1,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "avg_watch_s": 8,
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18170501950493712.jpg"
   },
   {
@@ -270,19 +287,6 @@
    "shares": 0,
    "avg_watch_s": 11,
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18027094025714781.jpg"
-  },
-  {
-   "date": "Fri Dec 4",
-   "title": "China proposes rules to stop people falling for robots",
-   "type": "Reel",
-   "views": 3,
-   "reach": 3,
-   "likes": 1,
-   "comments": 0,
-   "saves": 0,
-   "shares": 0,
-   "avg_watch_s": 5,
-   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18141191932712240.jpg"
   }
  ],
  "live": true
