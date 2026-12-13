@@ -1,8 +1,20 @@
 {
  "account": "@okugroup",
  "read_only": true,
- "exported_at": "Dec 11, 2026 8:51 PM ET",
+ "exported_at": "Dec 12, 2026 8:50 PM ET",
  "posts": [
+  {
+   "posted": "Sat Dec 12 \u00b7 9:04 AM ET",
+   "title": "Humanoid robot hauls two thousand kilos in two hours",
+   "type": "Reel",
+   "mira": true,
+   "permalink": "https://www.instagram.com/reel/Dg2eV-ehm9Y/",
+   "views": 3,
+   "reach": 3,
+   "likes": 1,
+   "stats_as_of": "2026-12-12",
+   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18002018325103129.jpg"
+  },
   {
    "posted": "Fri Dec 11 \u00b7 9:07 AM ET",
    "title": "Meta's AI rebuilds movie scenes from brain scans",
@@ -12,7 +24,7 @@
    "views": 3,
    "reach": 3,
    "likes": 1,
-   "stats_as_of": "2026-12-11",
+   "stats_as_of": "2026-12-12",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18123264730771315.jpg"
   },
   {
@@ -24,7 +36,7 @@
    "views": 4,
    "reach": 3,
    "likes": 1,
-   "stats_as_of": "2026-12-11",
+   "stats_as_of": "2026-12-12",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18170501950493712.jpg"
   },
   {
@@ -36,7 +48,7 @@
    "views": 6,
    "reach": 5,
    "likes": 1,
-   "stats_as_of": "2026-12-11",
+   "stats_as_of": "2026-12-12",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18252353260312828.jpg"
   },
   {
@@ -48,7 +60,7 @@
    "views": 2,
    "reach": 2,
    "likes": 1,
-   "stats_as_of": "2026-12-11",
+   "stats_as_of": "2026-12-12",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18133901332843328.jpg"
   },
   {
@@ -60,7 +72,7 @@
    "views": 4,
    "reach": 3,
    "likes": 1,
-   "stats_as_of": "2026-12-11",
+   "stats_as_of": "2026-12-12",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18030750983874616.jpg"
   },
   {
@@ -72,7 +84,7 @@
    "views": 3,
    "reach": 3,
    "likes": 0,
-   "stats_as_of": "2026-12-11",
+   "stats_as_of": "2026-12-12",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18103178486662513.jpg"
   },
   {
@@ -84,7 +96,7 @@
    "views": 6,
    "reach": 4,
    "likes": 1,
-   "stats_as_of": "2026-12-11",
+   "stats_as_of": "2026-12-12",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17901104997412349.jpg"
   },
   {
@@ -97,7 +109,7 @@
    "reach": 4,
    "likes": 1,
    "stats_as_of": "2026-12-11",
-   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18027094025714781.jpg"
+   "thumb": null
   },
   {
    "posted": "Fri Dec 4 \u00b7 9:07 AM ET",

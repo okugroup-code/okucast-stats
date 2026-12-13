@@ -1,14 +1,14 @@
 {
  "account": "@okugroup",
  "read_only": true,
- "taken_at": "Dec 11, 2026 8:51 PM ET",
+ "taken_at": "Dec 12, 2026 8:50 PM ET",
  "followers": 20,
  "followers_change": 0,
- "prev_taken_at": "Dec 10",
+ "prev_taken_at": "Dec 11",
  "following": 113,
- "media_count": 61,
+ "media_count": 62,
  "last_24h": {
-  "views": 4,
+  "views": 3,
   "reach": 3,
   "profile_views": 0,
   "accounts_engaged": 1
@@ -181,9 +181,26 @@
   {
    "date": "2026-12-11",
    "followers": 20
+  },
+  {
+   "date": "2026-12-12",
+   "followers": 20
   }
  ],
  "posts": [
+  {
+   "date": "Sat Dec 12",
+   "title": "Humanoid robot hauls two thousand kilos in two hours",
+   "type": "Reel",
+   "views": 3,
+   "reach": 3,
+   "likes": 1,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "avg_watch_s": 3,
+   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18002018325103129.jpg"
+  },
   {
    "date": "Fri Dec 11",
    "title": "Meta's AI rebuilds movie scenes from brain scans",
@@ -194,7 +211,7 @@
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avg_watch_s": 11,
+   "avg_watch_s": 9,
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18123264730771315.jpg"
   },
   {
@@ -274,19 +291,6 @@
    "shares": 0,
    "avg_watch_s": 19,
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17901104997412349.jpg"
-  },
-  {
-   "date": "Sat Dec 5",
-   "title": "Amazon's new AI brain already runs about five hundred robots",
-   "type": "Reel",
-   "views": 7,
-   "reach": 4,
-   "likes": 1,
-   "comments": 0,
-   "saves": 0,
-   "shares": 0,
-   "avg_watch_s": 11,
-   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18027094025714781.jpg"
   }
  ],
  "live": true
