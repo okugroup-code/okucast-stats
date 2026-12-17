@@ -1,15 +1,15 @@
 {
  "account": "@okugroup",
  "read_only": true,
- "exported_at": "Dec 15, 2026 8:54 PM ET",
+ "exported_at": "Dec 16, 2026 8:47 PM ET",
  "post_now_live": false,
  "posts": [
   {
-   "id": "2026-12-16-ai-flags-500-science-papers-fake-data",
+   "id": "2026-12-17-google-gemini-titanium-100-critical-bugs",
    "date": null,
    "folder": "inbox",
    "status": "Awaiting approval",
-   "headline": "AI flagged five hundred science papers for possible fake data",
+   "headline": "Google's new AI found over one hundred critical software bugs in two days",
    "hook": "Hidden until posted",
    "caption": "Caption hidden until posted",
    "hashtags": [],
@@ -19,7 +19,7 @@
    "look": null,
    "duration_s": null,
    "sources": [],
-   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/2026-12-16-ai-flags-500-science-papers-fake-data.jpg",
+   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/2026-12-17-google-gemini-titanium-100-critical-bugs.jpg",
    "post_time": "9:00 AM ET",
    "scheduled": null,
    "scheduled_by_phone": false,

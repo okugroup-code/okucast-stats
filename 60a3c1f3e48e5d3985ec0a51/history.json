@@ -1,8 +1,20 @@
 {
  "account": "@okugroup",
  "read_only": true,
- "exported_at": "Dec 15, 2026 8:54 PM ET",
+ "exported_at": "Dec 16, 2026 8:47 PM ET",
  "posts": [
+  {
+   "posted": "Wed Dec 16 \u00b7 9:06 AM ET",
+   "title": "AI flagged five hundred science papers for possible fake\u2026",
+   "type": "Reel",
+   "mira": true,
+   "permalink": "https://www.instagram.com/reel/DhAx0lYgpIT/",
+   "views": 4,
+   "reach": 3,
+   "likes": 1,
+   "stats_as_of": "2026-12-16",
+   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17987925257901205.jpg"
+  },
   {
    "posted": "Tue Dec 15 \u00b7 9:04 AM ET",
    "title": "Claude AI found a possible dwarf planet in five hours",
@@ -12,7 +24,7 @@
    "views": 3,
    "reach": 3,
    "likes": 1,
-   "stats_as_of": "2026-12-15",
+   "stats_as_of": "2026-12-16",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18093764753709552.jpg"
   },
   {
@@ -24,7 +36,7 @@
    "views": 4,
    "reach": 4,
    "likes": 1,
-   "stats_as_of": "2026-12-15",
+   "stats_as_of": "2026-12-16",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18138507478707308.jpg"
   },
   {
@@ -36,7 +48,7 @@
    "views": 29,
    "reach": 27,
    "likes": 1,
-   "stats_as_of": "2026-12-15",
+   "stats_as_of": "2026-12-16",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18174392272473622.jpg"
   },
   {
@@ -48,7 +60,7 @@
    "views": 3,
    "reach": 3,
    "likes": 1,
-   "stats_as_of": "2026-12-15",
+   "stats_as_of": "2026-12-16",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17983597050158634.jpg"
   },
   {
@@ -60,7 +72,7 @@
    "views": 3,
    "reach": 3,
    "likes": 1,
-   "stats_as_of": "2026-12-15",
+   "stats_as_of": "2026-12-16",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18002018325103129.jpg"
   },
   {
@@ -72,7 +84,7 @@
    "views": 3,
    "reach": 3,
    "likes": 1,
-   "stats_as_of": "2026-12-15",
+   "stats_as_of": "2026-12-16",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18123264730771315.jpg"
   },
   {
@@ -84,7 +96,7 @@
    "views": 5,
    "reach": 3,
    "likes": 1,
-   "stats_as_of": "2026-12-15",
+   "stats_as_of": "2026-12-16",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18170501950493712.jpg"
   },
   {
@@ -97,7 +109,7 @@
    "reach": 5,
    "likes": 1,
    "stats_as_of": "2026-12-15",
-   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18252353260312828.jpg"
+   "thumb": null
   },
   {
    "posted": "Tue Dec 8 \u00b7 9:08 AM ET",
