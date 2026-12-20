@@ -1,18 +1,30 @@
 {
  "account": "@okugroup",
  "read_only": true,
- "exported_at": "Dec 18, 2026 8:48 PM ET",
+ "exported_at": "Dec 19, 2026 8:50 PM ET",
  "posts": [
+  {
+   "posted": "Sat Dec 19 \u00b7 9:05 AM ET",
+   "title": "Anthropic offers one hundred million dollars to test\u2026",
+   "type": "Reel",
+   "mira": true,
+   "permalink": "https://www.instagram.com/reel/DhIgDHIBebR/",
+   "views": 5,
+   "reach": 4,
+   "likes": 1,
+   "stats_as_of": "2026-12-19",
+   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17917669251476401.jpg"
+  },
   {
    "posted": "Fri Dec 18 \u00b7 9:07 AM ET",
    "title": "Boston Dynamics' Atlas robot sorted car parts with\u2026",
    "type": "Reel",
    "mira": true,
    "permalink": "https://www.instagram.com/reel/DhF7eEXhmGI/",
-   "views": 6,
-   "reach": 3,
+   "views": 9,
+   "reach": 4,
    "likes": 1,
-   "stats_as_of": "2026-12-18",
+   "stats_as_of": "2026-12-19",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18131749501903020.jpg"
   },
   {
@@ -24,7 +36,7 @@
    "views": 9,
    "reach": 5,
    "likes": 2,
-   "stats_as_of": "2026-12-18",
+   "stats_as_of": "2026-12-19",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18134021356863862.jpg"
   },
   {
@@ -33,10 +45,10 @@
    "type": "Reel",
    "mira": true,
    "permalink": "https://www.instagram.com/reel/DhAx0lYgpIT/",
-   "views": 4,
-   "reach": 3,
+   "views": 5,
+   "reach": 4,
    "likes": 1,
-   "stats_as_of": "2026-12-18",
+   "stats_as_of": "2026-12-19",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17987925257901205.jpg"
   },
   {
@@ -45,10 +57,10 @@
    "type": "Reel",
    "mira": true,
    "permalink": "https://www.instagram.com/reel/Dg-MxWyhIiQ/",
-   "views": 3,
-   "reach": 3,
+   "views": 5,
+   "reach": 4,
    "likes": 1,
-   "stats_as_of": "2026-12-18",
+   "stats_as_of": "2026-12-19",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18093764753709552.jpg"
   },
   {
@@ -60,7 +72,7 @@
    "views": 5,
    "reach": 5,
    "likes": 1,
-   "stats_as_of": "2026-12-18",
+   "stats_as_of": "2026-12-19",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18138507478707308.jpg"
   },
   {
@@ -72,7 +84,7 @@
    "views": 29,
    "reach": 27,
    "likes": 1,
-   "stats_as_of": "2026-12-18",
+   "stats_as_of": "2026-12-19",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18174392272473622.jpg"
   },
   {
@@ -84,7 +96,7 @@
    "views": 3,
    "reach": 3,
    "likes": 1,
-   "stats_as_of": "2026-12-18",
+   "stats_as_of": "2026-12-19",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17983597050158634.jpg"
   },
   {
@@ -97,7 +109,7 @@
    "reach": 3,
    "likes": 1,
    "stats_as_of": "2026-12-18",
-   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18002018325103129.jpg"
+   "thumb": null
   },
   {
    "posted": "Fri Dec 11 \u00b7 9:07 AM ET",
