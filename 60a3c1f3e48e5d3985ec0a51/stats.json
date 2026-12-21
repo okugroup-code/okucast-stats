@@ -1,17 +1,17 @@
 {
  "account": "@okugroup",
  "read_only": true,
- "taken_at": "Dec 19, 2026 8:50 PM ET",
+ "taken_at": "Dec 20, 2026 8:49 PM ET",
  "followers": 20,
  "followers_change": 0,
- "prev_taken_at": "Dec 18",
+ "prev_taken_at": "Dec 19",
  "following": 114,
- "media_count": 70,
+ "media_count": 72,
  "last_24h": {
-  "views": 12,
-  "reach": 4,
+  "views": 27,
+  "reach": 26,
   "profile_views": 0,
-  "accounts_engaged": 1
+  "accounts_engaged": 0
  },
  "history": [
   {
@@ -213,33 +213,63 @@
   {
    "date": "2026-12-19",
    "followers": 20
+  },
+  {
+   "date": "2026-12-20",
+   "followers": 20
   }
  ],
  "posts": [
   {
+   "date": "Sun Dec 20",
+   "title": "This Week in AI & Robotics (Dec 13-19)",
+   "type": "Reel",
+   "views": 21,
+   "reach": 20,
+   "likes": 0,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "avg_watch_s": 4,
+   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17963795061290688.jpg"
+  },
+  {
+   "date": "Sun Dec 20",
+   "title": "FAA whistleblower warns about AI tool for air traffic\u2026",
+   "type": "Reel",
+   "views": 6,
+   "reach": 5,
+   "likes": 0,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "avg_watch_s": 1,
+   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18650135440023776.jpg"
+  },
+  {
    "date": "Sat Dec 19",
    "title": "Anthropic offers one hundred million dollars to test\u2026",
    "type": "Reel",
-   "views": 5,
-   "reach": 4,
+   "views": 8,
+   "reach": 6,
    "likes": 1,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avg_watch_s": 9,
+   "avg_watch_s": 6,
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17917669251476401.jpg"
   },
   {
    "date": "Fri Dec 18",
    "title": "Boston Dynamics' Atlas robot sorted car parts with\u2026",
    "type": "Reel",
-   "views": 9,
-   "reach": 4,
+   "views": 10,
+   "reach": 5,
    "likes": 1,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avg_watch_s": 5,
+   "avg_watch_s": 4,
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18131749501903020.jpg"
   },
   {
@@ -293,32 +323,6 @@
    "shares": 0,
    "avg_watch_s": 2,
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18138507478707308.jpg"
-  },
-  {
-   "date": "Sun Dec 13",
-   "title": "This Week in AI & Robotics (Dec 6-12)",
-   "type": "Reel",
-   "views": 29,
-   "reach": 27,
-   "likes": 1,
-   "comments": 0,
-   "saves": 0,
-   "shares": 0,
-   "avg_watch_s": 4,
-   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18174392272473622.jpg"
-  },
-  {
-   "date": "Sun Dec 13",
-   "title": "Video games just derailed AI hackers",
-   "type": "Reel",
-   "views": 3,
-   "reach": 3,
-   "likes": 1,
-   "comments": 0,
-   "saves": 0,
-   "shares": 0,
-   "avg_watch_s": 4,
-   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17983597050158634.jpg"
   }
  ],
  "live": true
