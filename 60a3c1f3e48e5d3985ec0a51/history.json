@@ -1,18 +1,30 @@
 {
  "account": "@okugroup",
  "read_only": true,
- "exported_at": "Dec 22, 2026 8:51 PM ET",
+ "exported_at": "Dec 23, 2026 8:46 PM ET",
  "posts": [
+  {
+   "posted": "Wed Dec 23 \u00b7 9:05 AM ET",
+   "title": "Same AI persuades more when labeled human",
+   "type": "Reel",
+   "mira": true,
+   "permalink": "https://www.instagram.com/reel/DhSzRb0hy7S/",
+   "views": 3,
+   "reach": 3,
+   "likes": 1,
+   "stats_as_of": "2026-12-23",
+   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17911225308671901.jpg"
+  },
   {
    "posted": "Tue Dec 22 \u00b7 6:01 PM ET",
    "title": "The Latest in AI & Robotics (Dec 22, 2026)",
    "type": "Reel",
    "mira": false,
    "permalink": "https://www.instagram.com/reel/DhRL1zsN98J/",
-   "views": 7,
-   "reach": 6,
+   "views": 13,
+   "reach": 12,
    "likes": 1,
-   "stats_as_of": "2026-12-22",
+   "stats_as_of": "2026-12-23",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17963620449282961.jpg"
   },
   {
@@ -21,10 +33,10 @@
    "type": "Reel",
    "mira": true,
    "permalink": "https://www.instagram.com/reel/DhQOkBFsOX8/",
-   "views": 7,
-   "reach": 3,
+   "views": 8,
+   "reach": 4,
    "likes": 1,
-   "stats_as_of": "2026-12-22",
+   "stats_as_of": "2026-12-23",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18119241251580863.jpg"
   },
   {
@@ -33,10 +45,10 @@
    "type": "Reel",
    "mira": true,
    "permalink": "https://www.instagram.com/reel/DhNqGGZyMxx/",
-   "views": 2,
-   "reach": 2,
+   "views": 4,
+   "reach": 4,
    "likes": 1,
-   "stats_as_of": "2026-12-22",
+   "stats_as_of": "2026-12-23",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18118408535626881.jpg"
   },
   {
@@ -48,7 +60,7 @@
    "views": 39,
    "reach": 39,
    "likes": 1,
-   "stats_as_of": "2026-12-22",
+   "stats_as_of": "2026-12-23",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17963795061290688.jpg"
   },
   {
@@ -60,7 +72,7 @@
    "views": 6,
    "reach": 5,
    "likes": 0,
-   "stats_as_of": "2026-12-22",
+   "stats_as_of": "2026-12-23",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18650135440023776.jpg"
   },
   {
@@ -72,7 +84,7 @@
    "views": 8,
    "reach": 6,
    "likes": 1,
-   "stats_as_of": "2026-12-22",
+   "stats_as_of": "2026-12-23",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17917669251476401.jpg"
   },
   {
@@ -84,7 +96,7 @@
    "views": 10,
    "reach": 5,
    "likes": 1,
-   "stats_as_of": "2026-12-22",
+   "stats_as_of": "2026-12-23",
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18131749501903020.jpg"
   },
   {
@@ -97,7 +109,7 @@
    "reach": 5,
    "likes": 2,
    "stats_as_of": "2026-12-22",
-   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18134021356863862.jpg"
+   "thumb": null
   },
   {
    "posted": "Wed Dec 16 \u00b7 9:06 AM ET",
