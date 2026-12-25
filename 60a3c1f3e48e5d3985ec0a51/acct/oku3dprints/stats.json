@@ -1,10 +1,10 @@
 {
  "account": "@oku3dprints",
  "read_only": true,
- "taken_at": "Dec 23, 2026 8:46 PM ET",
+ "taken_at": "Dec 24, 2026 8:53 PM ET",
  "followers": 4,
  "followers_change": 0,
- "prev_taken_at": "Dec 22",
+ "prev_taken_at": "Dec 23",
  "following": 3,
  "media_count": 0,
  "last_24h": {
@@ -216,6 +216,10 @@
   },
   {
    "date": "2026-12-23",
+   "followers": 4
+  },
+  {
+   "date": "2026-12-24",
    "followers": 4
   }
  ],

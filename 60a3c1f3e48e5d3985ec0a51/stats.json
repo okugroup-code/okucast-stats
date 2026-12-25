@@ -1,14 +1,14 @@
 {
  "account": "@okugroup",
  "read_only": true,
- "taken_at": "Dec 23, 2026 8:46 PM ET",
+ "taken_at": "Dec 24, 2026 8:53 PM ET",
  "followers": 20,
  "followers_change": 0,
- "prev_taken_at": "Dec 22",
+ "prev_taken_at": "Dec 23",
  "following": 113,
- "media_count": 76,
+ "media_count": 78,
  "last_24h": {
-  "views": 6,
+  "views": 7,
   "reach": 5,
   "profile_views": 0,
   "accounts_engaged": 1
@@ -229,9 +229,39 @@
   {
    "date": "2026-12-23",
    "followers": 20
+  },
+  {
+   "date": "2026-12-24",
+   "followers": 20
   }
  ],
  "posts": [
+  {
+   "date": "Thu Dec 24",
+   "title": "The Latest in AI & Robotics (Dec 24, 2026)",
+   "type": "Reel",
+   "views": 3,
+   "reach": 2,
+   "likes": 0,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "avg_watch_s": 1,
+   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17897814780447266.jpg"
+  },
+  {
+   "date": "Thu Dec 24",
+   "title": "AI hacking drives 3,000% jump in response calls",
+   "type": "Reel",
+   "views": 5,
+   "reach": 4,
+   "likes": 1,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "avg_watch_s": 19,
+   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18139517071767319.jpg"
+  },
   {
    "date": "Wed Dec 23",
    "title": "Same AI persuades more when labeled human",
@@ -309,32 +339,6 @@
    "shares": 0,
    "avg_watch_s": 1,
    "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18650135440023776.jpg"
-  },
-  {
-   "date": "Sat Dec 19",
-   "title": "Anthropic offers one hundred million dollars to test\u2026",
-   "type": "Reel",
-   "views": 8,
-   "reach": 6,
-   "likes": 1,
-   "comments": 0,
-   "saves": 0,
-   "shares": 0,
-   "avg_watch_s": 6,
-   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/17917669251476401.jpg"
-  },
-  {
-   "date": "Fri Dec 18",
-   "title": "Boston Dynamics' Atlas robot sorted car parts with\u2026",
-   "type": "Reel",
-   "views": 10,
-   "reach": 5,
-   "likes": 1,
-   "comments": 0,
-   "saves": 0,
-   "shares": 0,
-   "avg_watch_s": 4,
-   "thumb": "https://okugroup-code.github.io/okucast-stats/60a3c1f3e48e5d3985ec0a51/thumbs/18131749501903020.jpg"
   }
  ],
  "live": true
